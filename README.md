@@ -1,116 +1,160 @@
 
 <h1 align="center">Andriana Nahirna</h1>
 
-<h3 align="center">Data Analytics | Business Intelligence | Data Engineering</h3>
+<h3 align="center">Junior Data & BI Analyst</h3>
 
 <p align="center">
-  Turning data into meaningful business insights
+  Data Analytics • Business Intelligence • Data Engineering
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Scotland%2C%20UK-1E3A5F?style=flat-square" alt="Location">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Data%20%26%20BI%20Analytics-2E7D66?style=flat-square" alt="Open to work">
+  Open to Data Analyst & BI Analyst opportunities
 </p>
 
 ---
 
 ## About Me
 
-I have a background in Applied Mathematics, Computer Science, and Data Engineering and Analytics, with a strong interest in transforming complex datasets into clear, actionable business insights.
+I have an academic background in Applied Mathematics, Computer Science, and Data Engineering & Analytics.
 
-My interests include business intelligence, exploratory data analysis, statistical modelling, data visualisation, and predictive analytics.
+My interests lie in business intelligence, data analysis, statistical modelling, and transforming complex datasets into clear and meaningful insights.
 
-- MSc studies in Data Engineering and Analytics — Lviv Polytechnic National University
-- BSc in Applied Mathematics and Computer Science — Lviv Polytechnic National University
-- Based in Scotland, United Kingdom
-- Open to Junior Data Analyst and BI Analyst opportunities
+My academic and portfolio projects cover the analytical workflow, including data preparation, data modelling, exploratory analysis, predictive modelling, visualisation, and business reporting.
+
+I am currently developing my practical analytics skills and seeking opportunities as a Junior Data Analyst or BI Analyst.
+
+---
 
 ## Technical Skills
 
-### Data Analysis & Business Intelligence
+### Data Analytics & Business Intelligence
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-315D8A?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-E8AD10?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-167D83?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Data Processing & Visualisation
+### Programming & Data Processing
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
 ### Statistics & Machine Learning
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-43853D?style=for-the-badge)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-315D8A?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-527A9F?style=for-the-badge)
 
-### Development & Data Engineering Tools
+### Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
 ---
 
 ## Featured Projects
 
-### Retail Demand Forecasting & Marketing Analytics
+### 01 | Sales & Profitability Dashboard
 
-An end-to-end retail analytics and forecasting case study based on my MSc thesis, using historical Walmart M5 data.
+**Power BI · DAX · Power Query · Data Modelling**
 
-<img src="https://raw.githubusercontent.com/AndrianaNahirna/retail-demand-forecasting/main/reports/actual_vs_forecast.png" width="100%" alt="Retail sales forecast">
+An interactive retail business intelligence report using the Tableau Sample Superstore dataset.
 
-**Key results:**
+The project includes:
 
-- Analysed 58.3 million historical observations across 30,490 item–store time series.
-- Engineered 40 forecasting features and evaluated seven forecasting configurations.
-- Reduced test RMSE by 24.08% compared with the seasonal naive baseline.
-- Reduced test RMSE by 6.30% compared with the historical mean baseline.
-- Achieved 3.21% daily WAPE at the aggregated retail network level.
-- Investigated pricing associations, demand patterns and forecast errors across different planning levels.
-- Created SQL reports and Power BI-ready analytical datasets.
+- Four interactive report pages
+- 25 DAX measures
+- Star schema with one fact table and four dimensions
+- Sales, profitability, customer and regional analysis
+- Interactive filters and business KPIs
+- Analysis of 10,194 order lines, representing $2.33M in sample sales
 
-**Technologies:** Python, pandas, NumPy, LightGBM, SQL, TreeSHAP, Matplotlib
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AndrianaNahirna/sales-profitability-dashboard/main/reports/executive-overview.png" alt="Sales and Profitability Dashboard" width="100%">
+</p>
 
-[**View Project →**](https://github.com/AndrianaNahirna/retail-demand-forecasting)
-
----
-
-### Fake News Detection & Dataset Bias Analysis
-
-A comparative NLP and machine learning study based on my BSc thesis, investigating classification performance, dataset-specific patterns and cross-dataset generalisation.
-
-**Key results:**
-
-- Analysed four datasets containing 87,220 raw records.
-- Evaluated 17 model experiments, including traditional machine learning and transformer-based approaches.
-- Achieved a macro F1-score of 95.05% with Logistic Regression on the main dataset.
-- Achieved a macro F1-score of 99.78% with RoBERTa on the same dataset.
-- Investigated dataset bias, source-related shortcuts and cross-dataset generalisation.
-- Demonstrated the limitations of evaluating models exclusively on a single dataset.
-
-**Technologies:** Python, pandas, NumPy, scikit-learn, NLP, RoBERTa, Matplotlib
-
-[**View Project →**](https://github.com/AndrianaNahirna/fake-news-detection)
+[View project and dashboard previews](https://github.com/AndrianaNahirna/sales-profitability-dashboard)
 
 ---
 
-## Areas of Expertise
+### 02 | E-commerce Customer Analytics
+
+**PostgreSQL · SQL · Python · Business Analytics**
+
+An end-to-end marketplace analytics case study using the Brazilian Olist e-commerce dataset.
+
+The project covers:
+
+- 99,441 recorded orders across nine source tables
+- R$13.22M in eligible merchandise GMV
+- RFM customer segmentation and cohort analysis
+- Customer purchasing behaviour
+- Delivery performance and customer satisfaction
+- SQL joins, CTEs, window functions and analytical views
+- Data quality checks and business recommendations
+
+[View project](https://github.com/AndrianaNahirna/ecommerce-customer-analytics)
+
+---
+
+### 03 | Retail Demand Forecasting & Marketing Analytics
+
+**Python · LightGBM · SQL · Time Series Analysis**
+
+A retail demand forecasting case study based on my MSc thesis, using historical Walmart M5 data.
+
+The project covers:
+
+- 58.3 million historical observations
+- 30,490 item-store time series
+- Feature engineering and demand forecasting
+- Historical sales, pricing and calendar factors
+- Forecast evaluation across aggregation levels
+- Demand patterns and model interpretability
+- Inventory and procurement planning applications
+
+[View project](https://github.com/AndrianaNahirna/retail-demand-forecasting)
+
+---
+
+### 04 | Fake News Detection & Dataset Bias Analysis
+
+**Python · Machine Learning · NLP · Scikit-learn**
+
+A comparative machine learning study based on my BSc thesis.
+
+The project covers:
+
+- Four datasets containing 87,220 raw records
+- Text preprocessing and exploratory data analysis
+- Traditional machine learning and transformer models
+- Model evaluation and performance comparison
+- Dataset bias and cross-dataset generalisation
+- Limitations of automated news classification
+
+[View project](https://github.com/AndrianaNahirna/fake-news-detection)
+
+---
+
+## Analytical Interests
 
 | Business Analytics | Technical Analytics |
 | --- | --- |
-| Business KPI analysis | Exploratory data analysis |
-| Sales and demand analysis | Statistical analysis |
-| Marketing analytics | Data cleaning and validation |
-| Customer segmentation concepts | Time-series forecasting |
-| Business intelligence | Feature engineering |
-| Data visualisation | Machine learning evaluation |
-| Analytical reporting | ETL and data pipelines |
+| Sales & profitability analysis | SQL & relational databases |
+| Business KPI reporting | Data cleaning & transformation |
+| Customer segmentation | Dimensional data modelling |
+| Customer behaviour & retention | Data visualisation |
+| Marketing analytics | Statistical analysis |
+| Retail & demand analytics | Predictive modelling |
+| Business intelligence | ETL & data pipelines |
 
 ---
 
@@ -118,17 +162,32 @@ A comparative NLP and machine learning study based on my BSc thesis, investigati
 
 **Lviv Polytechnic National University**
 
-- MSc — Data Engineering and Analytics, 2025–2026
-- BSc — Applied Mathematics and Computer Science, 2021–2025
+- MSc — Data Engineering and Analytics (2025–2026)
+- BSc — Applied Mathematics and Computer Science (2021–2025)
 
 ---
 
-## Connect With Me
+## Currently Developing
 
-I am interested in opportunities in data analytics and business intelligence, where I can apply my analytical and technical skills to real-world business problems.
+- Advanced SQL and analytical problem-solving
+- Power BI, DAX and data modelling
+- Excel for business reporting
+- Python for data analytics and automation
+- Business metrics and data-driven decision-making
+
+---
+
+## Let's Connect
+
+I am open to junior and graduate opportunities in:
+
+- Data Analytics
+- Business Intelligence
+- Reporting & Insights
+- Business Data Analytics
+
+My portfolio includes academic and personal projects developed using independent research, documentation and AI-assisted workflows.
 
 <p align="center">
-  <a href="https://github.com/AndrianaNahirna">
-    <img src="https://img.shields.io/badge/GitHub-AndrianaNahirna-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
+  <i>Combining analytical thinking, mathematics and technology to understand data and support better business decisions.</i>
 </p>
