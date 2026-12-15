@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  Open to Data Analyst & BI Analyst opportunities
+  Open to junior data and BI opportunities
 </p>
 
 ---
