@@ -4,24 +4,24 @@
 <h3 align="center">Junior Data & BI Analyst</h3>
 
 <p align="center">
-  Data Analytics • Business Intelligence • Data Engineering
+  SQL • Power BI • Python • Excel
 </p>
 
 <p align="center">
-  Open to junior data and BI opportunities
+  Open to Junior Data Analyst & BI Analyst opportunities
 </p>
 
 ---
 
 ## About Me
 
-I have an academic background in Applied Mathematics, Computer Science, and Data Engineering & Analytics.
+I have an academic background in Applied Mathematics, Computer Science, and Data Engineering & Analytics, with a strong interest in data analytics and business intelligence.
 
-My interests lie in business intelligence, data analysis, statistical modelling, and transforming complex datasets into clear and meaningful insights.
+My portfolio includes projects in business reporting, customer analytics, retail demand forecasting, and machine learning, covering data preparation, modelling, analysis, and visualisation.
 
-My academic and portfolio projects cover the analytical workflow, including data preparation, data modelling, exploratory analysis, predictive modelling, visualisation, and business reporting.
+I enjoy solving analytical problems, exploring relationships within data, and transforming complex information into clear and meaningful business insights.
 
-I am currently developing my practical analytics skills and seeking opportunities as a Junior Data Analyst or BI Analyst.
+I am currently developing my practical analytics skills and seeking my first professional opportunity as a Data Analyst or BI Analyst.
 
 ---
 
@@ -32,7 +32,7 @@ I am currently developing my practical analytics skills and seeking opportunitie
 ![SQL](https://img.shields.io/badge/SQL-315D8A?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-E8AD10?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-E8AD10?style=for-the-badge&logoColor=black)
 ![Power Query](https://img.shields.io/badge/Power_Query-167D83?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
@@ -44,7 +44,7 @@ I am currently developing my practical analytics skills and seeking opportunitie
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
-### Statistics & Machine Learning
+### Statistics, Visualisation & Machine Learning
 
 ![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-43853D?style=for-the-badge)
@@ -62,132 +62,147 @@ I am currently developing my practical analytics skills and seeking opportunitie
 
 ## Featured Projects
 
-### 01 | Sales & Profitability Dashboard
+### 01. [Sales & Profitability Dashboard](https://github.com/AndrianaNahirna/sales-profitability-dashboard)
 
-**Power BI · DAX · Power Query · Data Modelling**
+**Power BI | DAX | Power Query | Data Modelling**
 
-An interactive retail business intelligence report using the Tableau Sample Superstore dataset.
+An interactive business intelligence report analysing retail sales, profitability, customer behaviour, and regional performance using the Tableau Sample Superstore dataset.
 
-The project includes:
+**Project highlights:**
 
 - Four interactive report pages
-- 25 DAX measures
+- 25 DAX measures and business KPIs
 - Star schema with one fact table and four dimensions
-- Sales, profitability, customer and regional analysis
-- Interactive filters and business KPIs
-- Analysis of 10,194 order lines, representing $2.33M in sample sales
+- Analysis of 10,194 order lines
+- $2.33M in sample sales and $292.30K in profit
+- Profitability, customer segmentation, and regional analysis
+- Interactive filters and dimensional data modelling
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AndrianaNahirna/sales-profitability-dashboard/main/reports/executive-overview.png" alt="Sales and Profitability Dashboard" width="100%">
+  <a href="https://github.com/AndrianaNahirna/sales-profitability-dashboard">
+    <img src="https://raw.githubusercontent.com/AndrianaNahirna/sales-profitability-dashboard/main/reports/executive-overview.png" alt="Sales and Profitability Dashboard" width="100%">
+  </a>
 </p>
 
-[View project and dashboard previews](https://github.com/AndrianaNahirna/sales-profitability-dashboard)
+[View Project →](https://github.com/AndrianaNahirna/sales-profitability-dashboard)
 
 ---
 
-### 02 | E-commerce Customer Analytics
+### 02. [E-commerce Customer Analytics](https://github.com/AndrianaNahirna/ecommerce-customer-analytics)
 
-**PostgreSQL · SQL · Python · Business Analytics**
+**SQL | PostgreSQL | Python | Business Analytics**
 
-An end-to-end marketplace analytics case study using the Brazilian Olist e-commerce dataset.
+An end-to-end analytical case study using the Brazilian Olist e-commerce dataset, focused on customer purchasing behaviour, retention, and operational performance.
 
-The project covers:
+**Project highlights:**
 
-- 99,441 recorded orders across nine source tables
+- Analysis of 99,441 recorded orders
 - R$13.22M in eligible merchandise GMV
-- RFM customer segmentation and cohort analysis
-- Customer purchasing behaviour
+- RFM customer segmentation
+- Cohort and repeat-purchase analysis
 - Delivery performance and customer satisfaction
-- SQL joins, CTEs, window functions and analytical views
-- Data quality checks and business recommendations
+- SQL joins, CTEs, window functions, and analytical views
+- Data quality validation and business recommendations
 
-[View project](https://github.com/AndrianaNahirna/ecommerce-customer-analytics)
+[View Project →](https://github.com/AndrianaNahirna/ecommerce-customer-analytics)
 
 ---
 
-### 03 | Retail Demand Forecasting & Marketing Analytics
+### 03. [Retail Demand Forecasting](https://github.com/AndrianaNahirna/retail-demand-forecasting)
 
-**Python · LightGBM · SQL · Time Series Analysis**
+**Python | LightGBM | PySpark | Time Series Analysis**
 
-A retail demand forecasting case study based on my MSc thesis, using historical Walmart M5 data.
+A retail demand forecasting project based on my Master's research using the Walmart M5 dataset, exploring historical sales patterns and the predictive value of marketing-related factors.
 
-The project covers:
+**Project highlights:**
 
-- 58.3 million historical observations
+- 58.3 million raw historical observations
 - 30,490 item-store time series
-- Feature engineering and demand forecasting
-- Historical sales, pricing and calendar factors
-- Forecast evaluation across aggregation levels
-- Demand patterns and model interpretability
-- Inventory and procurement planning applications
+- 28-day retail demand forecasting
+- Large-scale data processing and feature engineering
+- Historical sales, pricing, and calendar features
+- LightGBM model development and evaluation
+- Analysis of demand patterns and aggregation levels
+- Applications in inventory and procurement planning
 
-[View project](https://github.com/AndrianaNahirna/retail-demand-forecasting)
+[View Project →](https://github.com/AndrianaNahirna/retail-demand-forecasting)
 
 ---
 
-### 04 | Fake News Detection & Dataset Bias Analysis
+### 04. [Fake News Detection](https://github.com/AndrianaNahirna/fake-news-detection)
 
-**Python · Machine Learning · NLP · Scikit-learn**
+**Python | Machine Learning | NLP | Scikit-learn**
 
-A comparative machine learning study based on my BSc thesis.
+A machine learning project based on my Bachelor's thesis, investigating automated fake news classification and the limitations of models across different datasets.
 
-The project covers:
+**Project highlights:**
 
-- Four datasets containing 87,220 raw records
-- Text preprocessing and exploratory data analysis
+- Comparative analysis across four datasets
+- Exploratory data analysis and text preprocessing
+- TF-IDF feature extraction
 - Traditional machine learning and transformer models
-- Model evaluation and performance comparison
-- Dataset bias and cross-dataset generalisation
-- Limitations of automated news classification
+- Classification performance evaluation
+- Cross-dataset generalisation and dataset bias
+- Analysis of automated news classification limitations
 
-[View project](https://github.com/AndrianaNahirna/fake-news-detection)
+[View Project →](https://github.com/AndrianaNahirna/fake-news-detection)
 
 ---
 
-## Analytical Interests
+## Areas of Interest
 
 | Business Analytics | Technical Analytics |
 | --- | --- |
-| Sales & profitability analysis | SQL & relational databases |
-| Business KPI reporting | Data cleaning & transformation |
-| Customer segmentation | Dimensional data modelling |
-| Customer behaviour & retention | Data visualisation |
-| Marketing analytics | Statistical analysis |
-| Retail & demand analytics | Predictive modelling |
-| Business intelligence | ETL & data pipelines |
+| Sales & Profitability Analysis | SQL & Relational Databases |
+| Business Intelligence & Reporting | Data Cleaning & Transformation |
+| Customer Analytics & Segmentation | Dimensional Data Modelling |
+| Marketing Analytics | Data Visualisation |
+| Retail & Demand Analytics | Statistical Analysis |
+| Business Performance & KPIs | Predictive Modelling |
+| Data-Driven Decision-Making | ETL & Data Pipelines |
 
 ---
 
 ## Education
 
-**Lviv Polytechnic National University**
+### Lviv Polytechnic National University
 
-- MSc — Data Engineering and Analytics (2025–2026)
-- BSc — Applied Mathematics and Computer Science (2021–2025)
+**Master's Degree — Data Engineering and Analytics**  
+2025–2026
+
+Research: Retail demand forecasting considering the influence of marketing factors on customer behaviour.
+
+**Bachelor's Degree — Applied Mathematics and Computer Science**  
+2021–2025
+
+Research: Fake news detection using machine learning models.
 
 ---
 
 ## Currently Developing
 
-- Advanced SQL and analytical problem-solving
-- Power BI, DAX and data modelling
-- Excel for business reporting
+- SQL and analytical problem-solving
+- Power BI, DAX, and dimensional data modelling
+- Excel for business reporting and analysis
 - Python for data analytics and automation
-- Business metrics and data-driven decision-making
+- Business metrics and analytical decision-making
+- Data storytelling and professional communication
 
 ---
 
-## Let's Connect
+## Open to Opportunities
 
-I am open to junior and graduate opportunities in:
+I am interested in junior and graduate positions in:
 
 - Data Analytics
 - Business Intelligence
 - Reporting & Insights
 - Business Data Analytics
 
-My portfolio includes academic and personal projects developed using independent research, documentation and AI-assisted workflows.
+My portfolio combines academic research and personal projects developed through practical experimentation, documentation, and AI-assisted workflows.
+
+---
 
 <p align="center">
-  <i>Combining analytical thinking, mathematics and technology to understand data and support better business decisions.</i>
+  <i>Combining analytical thinking, mathematics, and technology to turn data into meaningful insights.</i>
 </p>
